@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	golang.org/x/net v0.63.0
 	howett.net/plist v1.0.1
-	software.sslmate.com/src/go-pkcs12 v0.7.4
+	software.sslmate.com/src/go-pkcs12 v0.8.0
 )
 
 require (
